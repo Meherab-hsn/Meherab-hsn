@@ -89,6 +89,7 @@
 - **Learning:** Data Structures & Algorithms in Java — going deep, step by step
 - **Researching:** Machine Learning — working with Pandas, NumPy and scikit-learn
 - **Focus:** Clean code and real-world project structure
+- Contributing to open-source Java projects
 
 <br/>
 
