@@ -11,7 +11,6 @@
   Portfolio: <a href="https://meherabhossain.me">meherabhossain.me</a>
 </p>
 
-- LinkedIn: https://www.linkedin.com/in/meherab-h0ssain
 
 <br/>
 
