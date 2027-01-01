@@ -1,8 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header" width="100%" alt="Meherab Hossain" />
 
-<p align="left">
+<p align="center">
   <img src="im.svg" alt="I'm" height="38" /><br/>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1200&color=2E9BFF&vCenter=true&width=260&height=40&lines=Meherab+Hossain;Java+Developer" alt="Meherab Hossain — Java Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1200&color=2E9BFF&center=true&vCenter=true&width=260&height=40&lines=Meherab+Hossain;Java+Developer" alt="Meherab Hossain — Java Developer" />
 </p>
 
 <p align="center">
