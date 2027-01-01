@@ -76,6 +76,17 @@
 
 <br/>
 
+<h2>Open Source Contributions</h2>
+<p>Selected pull requests merged by project maintainers.</p>
+<p><a href="https://github.com/Aaqibhafeezkhan/Books-API/pull/63"><img src="assets/pr63.svg" width="164" alt="Books-API #63"/></a><br/>Respected the Retry-After header when the upstream API returned 429 or 503.</p>
+<p><a href="https://github.com/Aaqibhafeezkhan/Books-API/pull/74"><img src="assets/pr74.svg" width="164" alt="Books-API #74"/></a><br/>Added caching for normalized book suggestions.</p>
+<p><a href="https://github.com/martinfrancois/outlook-to-imap/pull/150"><img src="assets/pr150.svg" width="220" alt="outlook-to-imap #150"/></a><br/>Restricted the health check to the exact /health path and added HEAD support.</p>
+<p><a href="https://github.com/Devesh-Yadav10/QueueForge/pull/29"><img src="assets/pr29.svg" width="172" alt="QueueForge #29"/></a><br/>Added a Java example showing how to submit a job safely on retry and poll for its status.</p>
+<p><a href="https://github.com/exchange-core/collections/pull/109"><img src="assets/pr109.svg" width="188" alt="collections #109"/></a><br/>Switched the order index in OrderBookNaiveImpl to LongObjectHashtable.</p>
+<a href="https://github.com/pulls?q=is%3Apr+author%3AMeherab-hsn+is%3Amerged">View all merged pull requests ↗</a>
+
+<br/>
+
 ## Featured Projects
 
 - **[fitkit](https://github.com/Meherab-hsn/fitkit)** — Java project, fitness-focused build.
@@ -89,17 +100,6 @@
 - **Researching:** Machine Learning — working with Pandas, NumPy and scikit-learn
 - **Focus:** Clean code and real-world project structure
 - Contributing to open-source Java projects
-
-<br/>
-
-<h2>Open Source Contributions</h2>
-<p>Selected pull requests merged by project maintainers.</p>
-<p><a href="https://github.com/Aaqibhafeezkhan/Books-API/pull/63"><img src="assets/pr63.svg" width="164" alt="Books-API #63"/></a><br/>Respected the Retry-After header when the upstream API returned 429 or 503.</p>
-<p><a href="https://github.com/Aaqibhafeezkhan/Books-API/pull/74"><img src="assets/pr74.svg" width="164" alt="Books-API #74"/></a><br/>Added caching for normalized book suggestions.</p>
-<p><a href="https://github.com/martinfrancois/outlook-to-imap/pull/150"><img src="assets/pr150.svg" width="220" alt="outlook-to-imap #150"/></a><br/>Restricted the health check to the exact /health path and added HEAD support.</p>
-<p><a href="https://github.com/Devesh-Yadav10/QueueForge/pull/29"><img src="assets/pr29.svg" width="172" alt="QueueForge #29"/></a><br/>Added a Java example showing how to submit a job safely on retry and poll for its status.</p>
-<p><a href="https://github.com/exchange-core/collections/pull/109"><img src="assets/pr109.svg" width="188" alt="collections #109"/></a><br/>Switched the order index in OrderBookNaiveImpl to LongObjectHashtable.</p>
-<a href="https://github.com/pulls?q=is%3Apr+author%3AMeherab-hsn+is%3Amerged">View all merged pull requests ↗</a>
 
 <br/>
 
