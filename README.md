@@ -92,6 +92,7 @@
 - **Researching:** Machine Learning — working with Pandas, NumPy and scikit-learn
 - **Focus:** Clean code and real-world project structure
 - Contributing to open-source Java projects
+-  Open to Java backend internship opportunities
 
 <br/>
 
