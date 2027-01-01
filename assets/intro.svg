@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="86" viewBox="0 0 320 86">
+<style>
+text{fill:#9c542c;font-weight:700;text-anchor:middle}
+@media(prefers-color-scheme:dark){text{fill:#efbc91}}
+
+@keyframes name{0%,28%,100%{width:240px}38%,78%{width:0px}}
+@keyframes job{0%,38%,78%,100%{width:0px}53%,68%{width:240px}}
+@media(prefers-reduced-motion:no-preference){.name,.role{animation:name 9s steps(15) -8.95s infinite}.role{opacity:1;animation:job 9s steps(14) -8.95s infinite}}
+</style><defs><clipPath id="n"><rect class="name" x="40" y="40" width="240" height="46"/></clipPath><clipPath id="j"><rect class="role" x="48" y="40" width="0" height="46"/></clipPath></defs>
+<text x="160" y="33" font-size="32" font-family="Arial,sans-serif">I'm</text>
+<g font-family="monospace" font-size="25"><text clip-path="url(#n)" x="160" y="71">Meherab Hossain</text><text clip-path="url(#j)" x="160" y="71">Java Developer</text></g></svg>

@@ -1,4 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="Meherab Hossain • Java Developer • Spring Boot"/>
+<img src="assets/header.svg" width="100%" alt="" />
+
+<p align="center">
+  <img src="assets/intro.svg" width="320" alt="I'm Meherab Hossain, Java Developer" />
+</p>
 
 <p align="center">
   <b>Meherab Hossain</b> is a Java developer and CSE student at Southeast University, Bangladesh.<br/>
