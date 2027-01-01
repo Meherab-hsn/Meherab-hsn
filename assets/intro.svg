@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="86" viewBox="0 0 320 86">
 <style>
-text{fill:#9c542c;font-weight:700;text-anchor:middle}
-@media(prefers-color-scheme:dark){text{fill:#efbc91}}
+text{fill:#874827;font-weight:700;text-anchor:middle}
+@media(prefers-color-scheme:dark){text{fill:#E0CBBB}}
 
 @keyframes name{0%,28%,100%{width:240px}38%,78%{width:0px}}
 @keyframes job{0%,38%,78%,100%{width:0px}53%,68%{width:240px}}
